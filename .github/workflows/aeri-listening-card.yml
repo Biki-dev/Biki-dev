@@ -20,7 +20,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Generate Aeri listening card
-        uses: grapedjuice/aeri/.github/actions/listenbrainz-card@main
+        uses: Biki-dev/ytm-rs/.github/actions/listenbrainz-card@335650cb3df0f5cfadbda12c94f83837dd2e8b4e
         with:
           listenbrainz-user: Biki-dev
           output: aeri-listening.svg
